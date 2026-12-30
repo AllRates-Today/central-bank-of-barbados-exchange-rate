@@ -32,21 +32,21 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Central Bank of Barbados (the API currently flags this table as stale) — 14 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by Central Bank of Barbados — 14 rates. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | BZD | BBD | buy | 0.99688 |
 | BZD | BBD | sell | 1.00313 |
-| CAD | BBD | buy | 1.38198 |
-| CAD | BBD | sell | 1.41355 |
-| EUR | BBD | buy | 2.12166 |
-| EUR | BBD | sell | 2.1655 |
-| GBP | BBD | buy | 2.53396 |
-| GBP | BBD | sell | 2.58633 |
-| GYD | BBD | buy | 0.00956 |
-| GYD | BBD | sell | 0.00962 |
-| USD | BBD | buy | 1.99 |
+| CAD | BBD | buy | 1.38076 |
+| CAD | BBD | sell | 1.40964 |
+| EUR | BBD | buy | 2.11719 |
+| EUR | BBD | sell | 2.15688 |
+| GBP | BBD | buy | 2.53515 |
+| GBP | BBD | sell | 2.58268 |
+| GYD | BBD | buy | 0.00954 |
+| GYD | BBD | sell | 0.0096 |
+| USD | BBD | buy | 1.99375 |
 | USD | BBD | sell | 2.02768 |
 | XCD | BBD | buy | 0.73843 |
 | XCD | BBD | sell | 0.74306 |
